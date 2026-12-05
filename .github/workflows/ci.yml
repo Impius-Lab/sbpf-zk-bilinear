@@ -34,5 +34,5 @@ jobs:
       - name: Run release test suite (200,000+ differential vectors + SIMD-0388 BLS12-381)
         run: cargo test --workspace --release
 
-      - name: Verify strict #![no_std] compilation (wasm32-unknown-unknown)
+      - name: "Verify strict #![no_std] compilation (wasm32-unknown-unknown)"
         run: cargo check -p sbpf-stark-preview --target wasm32-unknown-unknown --release
