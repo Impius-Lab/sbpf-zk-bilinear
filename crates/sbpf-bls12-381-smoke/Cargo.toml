@@ -1,0 +1,20 @@
+[package]
+name = "sbpf-bls12-381-smoke"
+description = "Day-0 preview: zero-copy, <4 KiB stack-safe SIMD-0388 solana-bls12-381 in-place G1 linear combination and Groth16-equation pairing_check smoke crate"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+# `solana-bls12-381 v0.1.0` was finalized on `anza-xyz/solana-sdk` master
+# (PR #1070, Nov 2026); crates.io currently holds only the `0.0.0` placeholder.
+solana-bls12-381 = { git = "https://github.com/anza-xyz/solana-sdk.git", rev = "916c242ffb0dd7318de6ff6b8996bf13aceb50ae" }
+
+[lints]
+workspace = true
